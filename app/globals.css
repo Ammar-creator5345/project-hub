@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f2f2f2;
+  --foreground: #171717;
+  --primary-text-color: black;
+  --secondary-text-color: rgb(117, 99, 99);
+  --secondary-background: white;
+  --primary-border: rgb(216, 208, 208);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-primary-text-color: var(--primary-text-color);
+  --color-secondary-text-color: var(--secondary-text-color);
+  --color-secondary-background: var(--secondary-background);
+}
+
+/* @media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+} */
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.project-table {
+  border-radius: 20px;
+  overflow: hidden;
+  width: fit-content;
+  margin: 50px auto;
+  box-shadow: 1px 1px 10px black;
+}
+
+.project-table table {
+  overflow: hidden;
+  border: none;
+  background-color: var(--secondary-background);
+}
+
+.project-table tr {
+  border-top: 1px solid var(--primary-border);
+}
+
+.project-table td:first-child {
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.project-table td:last-child {
+  font-size: 14px;
+}
+
+.project-table th {
+  background: var(--background);
+}
+
+.project-table tr,
+.project-table td,
+.project-table th {
+  text-align: left;
+}
+
+.project-table th,
+.project-table td {
+  padding: 7px 40px;
+}
+
+.project-table tbody tr:hover{
+  background-color: rgb(231, 231, 223);
+  cursor: pointer;
+}
